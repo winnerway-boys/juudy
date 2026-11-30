@@ -17,16 +17,16 @@ Price, order flow and market structure — in one workspace.
 
 ## 下载 / Download
 
-**[⬇ Windows：下载安装 EXE](https://github.com/winnerway-boys/juudy/releases/download/v1.5.0-windows-20261029/Juudy-1.5.0-setup.exe)**　·　**[⬇ macOS：下载 DMG](https://github.com/winnerway-boys/juudy/releases/download/v1.9.1-macos-20261130/GoodTrade-1.9.1.dmg)**
+**[⬇ Windows：下载安装 EXE](https://github.com/winnerway-boys/juudy/releases/download/v1.5.0-windows-20261029/Juudy-1.5.0-setup.exe)**　·　**[⬇ macOS：下载 DMG](https://github.com/winnerway-boys/juudy/releases/download/v1.9.2-macos-20261130/GoodTrade-1.9.2.dmg)**
 
 | 平台 / Platform | 公开版本 / Version | 系统要求 / Requirements | 发布说明 / Release notes |
 | :--- | :--- | :--- | :--- |
 | **Windows** | **1.5.0 · 2026-10-29** | Windows 11 / Windows 10 22H2，64 位 x64 | [默认六宫格与面板关闭 / Six-chart default & panel close](https://github.com/winnerway-boys/juudy/releases/tag/v1.5.0-windows-20261029) |
-| **macOS** | **1.9.1 · 2026-11-30** | macOS 15+，Apple silicon（M1+） | [拖线松一次发一次 / One order change per drag release](https://github.com/winnerway-boys/juudy/releases/tag/v1.9.1-macos-20261130) |
+| **macOS** | **1.9.2 · 2026-11-30** | macOS 15+，Apple silicon（M1+） | [下单预演挪到右边、主图不再闪 / Order preview on the right, no more flicker](https://github.com/winnerway-boys/juudy/releases/tag/v1.9.2-macos-20261130) |
 
 Windows 安装包约 **244 MiB**（256,106,033 字节）；[SHA256 校验文件](https://github.com/winnerway-boys/juudy/releases/download/v1.5.0-windows-20261029/Juudy-1.5.0-setup.exe.sha256)。选用对应平台的下载链接；两个平台的公开版本号可能不同。 / Choose the download for your operating system; public version numbers may differ by platform.
 
-macOS 1.9.1 已更新：拖 SL / TP 每次松手单独发出、按顺序确认；休市时显示「休市中」。1.9.0 起：**Juudy 改名 GoodTrade**，新图标与启动动效；主图布局更省地方、全圆角；十字线 / 缩放 / 拖动手感重做；长按手绘 Path；成交量叠主图（可调比例尺）；下单预演；DJ 模式飘带海；修复偶发全灰图区。安装盘打开后把 GoodTrade 拖进「应用程序」，设置与账户授权全部保留。安装包约 **51.7 MiB**；SHA256 见[发布页](https://github.com/winnerway-boys/juudy/releases/tag/v1.9.1-macos-20261130)。Windows 用户请用网页版 https://goodtrade-app.pages.dev 。 / macOS 1.9.1: every SL / TP drag release sends its own order change, in order; "Market closed" status. Since 1.9.0: Juudy is now GoodTrade, with a new icon and launch animation, a leaner rounded layout, reworked crosshair / zoom / drag feel, long-press Path drawing, a volume overlay with an adjustable scale, order preview, a ribbon-sea DJ mode, and a fix for the occasional all-grey chart. Drag GoodTrade into Applications; settings and account access are kept. Windows users: please use the web app at https://goodtrade-app.pages.dev.
+macOS 1.9.2 已更新：下单预演整组贴在最新 K 线右边、接触点有小圆点；主图不再闪；拖动更顺、拖完切周期不卡；不画已结束账户的持仓。1.9.1：拖 SL / TP 每次松手单独发出、按顺序确认；休市时显示「休市中」。1.9.0 起：**Juudy 改名 GoodTrade**，新图标与启动动效；主图布局更省地方、全圆角；十字线 / 缩放 / 拖动手感重做；长按手绘 Path；成交量叠主图（可调比例尺）；下单预演；DJ 模式飘带海；修复偶发全灰图区。安装盘打开后把 GoodTrade 拖进「应用程序」，设置与账户授权全部保留。安装包约 **51.7 MiB**；SHA256 见[发布页](https://github.com/winnerway-boys/juudy/releases/tag/v1.9.2-macos-20261130)。Windows 用户请用网页版 https://goodtrade-app.pages.dev 。 / macOS 1.9.2: the order preview sits just right of the latest bar with a dot where the entry line meets it; no more chart flicker; smoother dragging and no stall switching timeframes after a drag; no position tags for ended accounts. 1.9.1: every SL / TP drag release sends its own order change, in order; "Market closed" status. Since 1.9.0: Juudy is now GoodTrade, with a new icon and launch animation, a leaner rounded layout, reworked crosshair / zoom / drag feel, long-press Path drawing, a volume overlay with an adjustable scale, order preview, a ribbon-sea DJ mode, and a fix for the occasional all-grey chart. Drag GoodTrade into Applications; settings and account access are kept. Windows users: please use the web app at https://goodtrade-app.pages.dev.
 
 <a href="assets/screenshots/02-multi-chart-ui.jpg"><img src="assets/screenshots/02-multi-chart-ui.jpg" alt="Juudy 六宫格：主图、Trend、Order Flow、Big Prints、FVG 与 SMC 同屏" width="100%"></a>
 
@@ -165,11 +165,11 @@ Juudy 把实时行情、订单流、ICT 结构和策略研究放在同一张工�
 | CME 行情 | **TopstepX 账户 + ProjectX API 订阅**；当前不支持其他公司的账户 |
 | AI 工坊 | 自己的 AI API Key，例如 DeepSeek、智谱 GLM、火山方舟、通义千问 |
 
-1. 根据电脑系统安装：**Windows** 用户[下载 EXE](https://github.com/winnerway-boys/juudy/releases/download/v1.5.0-windows-20261029/Juudy-1.5.0-setup.exe)，双击 `Juudy-1.5.0-setup.exe`，按安装向导完成安装；**Mac** 用户[下载 DMG](https://github.com/winnerway-boys/juudy/releases/download/v1.9.1-macos-20261130/GoodTrade-1.9.1.dmg)，打开后把 GoodTrade 拖进「应用程序」。
+1. 根据电脑系统安装：**Windows** 用户[下载 EXE](https://github.com/winnerway-boys/juudy/releases/download/v1.5.0-windows-20261029/Juudy-1.5.0-setup.exe)，双击 `Juudy-1.5.0-setup.exe`，按安装向导完成安装；**Mac** 用户[下载 DMG](https://github.com/winnerway-boys/juudy/releases/download/v1.9.2-macos-20261130/GoodTrade-1.9.2.dmg)，打开后把 GoodTrade 拖进「应用程序」。
 2. 首次打开如被 macOS 拦截，可在「系统设置 → 隐私与安全性」查看提示，确认文件来自本仓库后点「仍要打开」。
 3. 按应用中的向导接入 AI 和 ProjectX，步骤中附有看图教程。未接入的功能暂不可用，可稍后补配。
 
-GitHub 无法访问或下载较慢时，请使用适合自己网络环境的访问方式。每个安装包的 SHA256 均列在对应平台的 Release 中。Windows 可在 PowerShell 中运行 `Get-FileHash .\Juudy-1.5.0-setup.exe -Algorithm SHA256`；Mac 可运行 `shasum -a 256 GoodTrade-1.9.1.dmg`，与发布页提供的校验值核对。
+GitHub 无法访问或下载较慢时，请使用适合自己网络环境的访问方式。每个安装包的 SHA256 均列在对应平台的 Release 中。Windows 可在 PowerShell 中运行 `Get-FileHash .\Juudy-1.5.0-setup.exe -Algorithm SHA256`；Mac 可运行 `shasum -a 256 GoodTrade-1.9.2.dmg`，与发布页提供的校验值核对。
 
 ### 试用、授权与反馈
 
@@ -191,7 +191,7 @@ GitHub 无法访问或下载较慢时，请使用适合自己网络环境的访�
 
 ### Install
 
-1. Choose your platform: **Windows** — [download the EXE](https://github.com/winnerway-boys/juudy/releases/download/v1.5.0-windows-20261029/Juudy-1.5.0-setup.exe), open `Juudy-1.5.0-setup.exe`, and follow the installer. **Mac** — [download the DMG](https://github.com/winnerway-boys/juudy/releases/download/v1.9.1-macos-20261130/GoodTrade-1.9.1.dmg) and drag GoodTrade into Applications.
+1. Choose your platform: **Windows** — [download the EXE](https://github.com/winnerway-boys/juudy/releases/download/v1.5.0-windows-20261029/Juudy-1.5.0-setup.exe), open `Juudy-1.5.0-setup.exe`, and follow the installer. **Mac** — [download the DMG](https://github.com/winnerway-boys/juudy/releases/download/v1.9.2-macos-20261130/GoodTrade-1.9.2.dmg) and drag GoodTrade into Applications.
 2. If macOS blocks the first launch, check System Settings → Privacy & Security. Confirm that the file came from this repository before choosing **Open Anyway**.
 3. Follow the illustrated in-app setup wizard. Connections can be completed later; features that need an unconfigured service remain unavailable.
 
@@ -201,7 +201,7 @@ Screenshots show the **1.2.0 owner build**. Check the [download table](#download
 
 Each version includes a **14-day free trial**. Email the in-app request code to **996032777@qq.com** for an unlock code valid for that computer and version. Use Settings → Feedback or the same email for support.
 
-Each platform's Release includes the installer's SHA256 checksum. On Windows, run `Get-FileHash .\Juudy-1.5.0-setup.exe -Algorithm SHA256` in PowerShell. On Mac, run `shasum -a 256 GoodTrade-1.9.1.dmg`. Compare the result with the checksum on the corresponding Release.
+Each platform's Release includes the installer's SHA256 checksum. On Windows, run `Get-FileHash .\Juudy-1.5.0-setup.exe -Algorithm SHA256` in PowerShell. On Mac, run `shasum -a 256 GoodTrade-1.9.2.dmg`. Compare the result with the checksum on the corresponding Release.
 
 </details>
 
